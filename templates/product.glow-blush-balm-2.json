@@ -273,32 +273,6 @@
         "text": ""
       }
     },
-    "image_with_text_EGtRTg": {
-      "type": "image-with-text",
-      "settings": {
-        "text-color": "auto",
-        "background-color": "none",
-        "container-width": 5,
-        "spacing-above": false,
-        "spacing-below": false,
-        "image-aspect-ratio": 44,
-        "mobile-image-aspect-ratio": 200,
-        "darken-image": false,
-        "parallax-enabled": false,
-        "text-position": "center",
-        "text-width": "medium",
-        "overlap": false,
-        "box-around-text": false,
-        "mobile-overlay": true,
-        "image": "shopify://shop_images/1cfd60c5994edd7ffe55ec81cd443963.jpg",
-        "mobile-image": "shopify://shop_images/99e1ddeae9ecd2ac4f51f59ed8c9d994.jpg",
-        "overline": "",
-        "title": "",
-        "description": "",
-        "link-url": "",
-        "link-text": ""
-      }
-    },
     "7f9c9a4d-3f4d-458a-a235-f9980ce0965a": {
       "type": "slideshow",
       "blocks": {
@@ -402,6 +376,19 @@
     "1741750975e37b9694": {
       "type": "apps",
       "blocks": {
+        "loox_reviews_loox_dynamic_section_z46HEW": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        },
         "loox_reviews_loox_dynamic_section_diYKYg": {
           "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "settings": {
@@ -417,6 +404,7 @@
         }
       },
       "block_order": [
+        "loox_reviews_loox_dynamic_section_z46HEW",
         "loox_reviews_loox_dynamic_section_diYKYg"
       ],
       "settings": {
@@ -592,7 +580,6 @@
     "b44324e2-2631-4b4f-a6b3-bcf8927f36e0",
     "b6733570-f064-45cf-a1e6-b865d317d0a8",
     "featured_text_jVqdBb",
-    "image_with_text_EGtRTg",
     "7f9c9a4d-3f4d-458a-a235-f9980ce0965a",
     "slideshow_bqPpE7",
     "fc8ba69e-08b6-414c-9a11-e03fbcf66b20",
